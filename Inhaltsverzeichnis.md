@@ -1,1 +1,1 @@
-Fragstellung/Hypothesen 
+[Fragstellung/Hypothesen](https://github.com/MichaelKru92/Projekt-ML-Modelierung/wiki/Fragestellung-Hypothesen)
