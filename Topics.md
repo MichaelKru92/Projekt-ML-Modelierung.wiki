@@ -1,5 +1,5 @@
-•⁠  ⁠Provider stellt Diagnose: Cluster zu Fachrichtung/Beruf 			(EVA)
-•⁠  ⁠Diagnose führt zu Kosten der Behandlung (Payer). 			(Till)
+•⁠  ⁠Provider stellt Diagnose: Cluster zu Fachrichtung/Beruf 			(EVA)/
+•⁠  ⁠Diagnose führt zu Kosten der Behandlung (Payer). 			(Till)/
 •⁠  ⁠Diagnose vorhersage von Restlebenszeit in Tagen? 			(Florian)
 •⁠  ⁠ZIP Code Vorhersagen anhand der Diagnose. 				(Michael)
 •⁠  ⁠Korrelation zwischen Restlebenszeit bei Diagnose XX pro ZIP/Code/Country. (Michael)
