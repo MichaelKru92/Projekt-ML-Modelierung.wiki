@@ -1,1 +1,0 @@
-Fragestellung/Hypothesen 
