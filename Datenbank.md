@@ -1,1 +1,1 @@
-[Metabolic_Syndrom_DB_Model.pdf](https://github.com/user-attachments/files/18490146/Metabolic_Syndrom_DB_Model.pdf)
+![image](https://github.com/user-attachments/assets/5450924a-ca50-41b4-b2d6-bdc62bb23087)
