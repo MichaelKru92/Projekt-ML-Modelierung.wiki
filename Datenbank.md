@@ -29,8 +29,7 @@ Abschließend wurden eine Datenqualitätsprüfung durchgeführt. Hierfür wurden
 
 2.Die Versionierung findet sich im ...
 
-3.Als Modell wurde ein Machine Learning auf Basis eines Random Forest Regressors trainiert. Der Code findet sich unter ... . Input variables sind hier BMI, Krankenversicherung, Alter und Medikamentenzahl, die die Gesundheitsausgaben einer Person zuverlässig vorhersagen soll. 
 
-4.Das Modell wurde mittels R²-Wert validiert. Hier ergab sich ein Ergebnis von 0.997 mit einer dementsprechend sehr hohen Genauigkeit und einer durchschnittlichen Abweichung von 34.841 USD. 
+
 
 
