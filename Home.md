@@ -26,5 +26,3 @@ Dieses Wiki dient nicht nur als interne Dokumentation, sondern kann auch als wer
 * Das Projekt ist ein Beispiel für die zunehmende Bedeutung von Datenmanagement-Kompetenzen und prädiktiven Modellen in der biomedizinischen Forschung und im Gesundheitswesen.
 * Die Kooperation mit MIRACUM und der Graduate School Rhein-Neckar unterstreicht die Relevanz des Projekts für die aktuelle Forschungspraxis.
 
-Unser GD
-https://drive.google.com/drive/folders/19xYbhDy55-DcapOuIaJzp46d4ZfyEGW1?usp=sharing
