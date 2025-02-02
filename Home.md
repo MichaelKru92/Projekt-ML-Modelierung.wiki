@@ -12,9 +12,9 @@ Dieses Wiki dient als umfassende Dokumentation des Projekts PF-Cost. Es enthält
 
 **Inhalte des Wikis**
 
-* **Administrative Dokumentation:** Hier finden sich der detaillierte Datenmanagementplan sowie alle relevanten administrativen Aspekte des Projekts.
-* **Technische Dokumentation:** Dieser Bereich beschreibt die technische Umsetzung des Projekts, einschließlich der Systemumgebung, des Quelldatenmodells (mit besonderem Fokus auf die relevanten Patientenmerkmale), des ETL-Prozesses (Extrahieren, Transformieren, Laden) und der Maßnahmen zur Datenqualitätssicherung.  Zudem werden alle wichtigen Überlegungen und Entscheidungen, die im Laufe des Projekts getroffen wurden, dokumentiert, insbesondere im Hinblick auf die Auswahl und Verarbeitung der Patientenmerkmale für das Vorhersagemodell.
-* **Dokumentation der Ergebnisse:** Die Ergebnisse des Projekts, einschließlich der Ergebnisse des Kostenvorhersagemodells, der Forschungsergebnisse und eines begleitenden Videos, werden hier präsentiert.  Die Evaluation des Modells wird einen zentralen Bestandteil der Ergebnisdokumentation bilden.
+* **Planung** .....
+* **Datenverarbeitung:**.... Di
+* **Dokumentation der Ergebnisse:** .......
 
 **Nutzen**
 
