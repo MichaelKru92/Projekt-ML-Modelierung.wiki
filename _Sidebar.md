@@ -1,11 +1,22 @@
 *  [Home](https://github.com/MichaelKru92/Projekt-ML-Modelierung/wiki)
+Planung
 * [Thema](https://github.com/MichaelKru92/Projekt-ML-Modelierung/wiki/Projektbeschreibung)
+* Datenmanagementplan
 * [Fragestellung/Hypothese](https://github.com/MichaelKru92/Projekt-ML-Modelierung/wiki/Fragestellung-Hypothesen)
-* [Datenbank](https://github.com/MichaelKru92/Projekt-ML-Modelierung/wiki/Datenbank)
+Administrative Dokumentation
+übersicht über github......
+
+Datenverarbeitung
+* [Erstellung der Quelldatenbank](https://github.com/MichaelKru92/Projekt-ML-Modelierung/wiki/Datenbank)
 * Quelldatenmodel
 *  tb.....
 * [Datenqualität](XXX)
 * [ETL Porzess](XXX)
-* [Das Model](https://github.com/MichaelKru92/Projekt-ML-Modelierung/wiki/Das-Model)
+* Programmierung des ML-Models
+
+Dokumentation der Ergebnisse
+* Forschungergewbnisse
+
+
 
 
