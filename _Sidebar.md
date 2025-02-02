@@ -12,7 +12,7 @@ Datenverarbeitung
 *  tb.....
 * [Datenqualität](XXX)
 * [ETL Porzess](XXX)
-* Programmierung des ML-Models
+* [Programmierung des ML-Models](https://github.com/MichaelKru92/Projekt-ML-Modelierung/wiki/Programmierung-des-ML%E2%80%90Models)
 
 Dokumentation der Ergebnisse
 * Forschungergewbnisse
