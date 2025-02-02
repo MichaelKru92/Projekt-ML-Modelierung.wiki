@@ -15,7 +15,7 @@ Datenverarbeitung
 * [Programmierung des ML-Models](https://github.com/MichaelKru92/Projekt-ML-Modelierung/wiki/Programmierung-des-ML%E2%80%90Models)
 
 Dokumentation der Ergebnisse
-* Forschungergewbnisse
+* [Forschungsergebnisse](https://github.com/MichaelKru92/Projekt-ML-Modelierung/wiki/Forschungsergebnisse)
 
 
 
