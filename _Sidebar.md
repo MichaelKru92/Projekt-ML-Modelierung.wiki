@@ -4,5 +4,6 @@
 * [Datenbank](https://github.com/MichaelKru92/Projekt-ML-Modelierung/wiki/Datenbank)
 * [Datenqualität](XXX)
 * [ETL Porzess](XXX)
+[Das Model](https://github.com/MichaelKru92/Projekt-ML-Modelierung/wiki/Das-Model)
 
 
