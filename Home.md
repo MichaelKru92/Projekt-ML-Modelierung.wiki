@@ -1,5 +1,3 @@
-Okay, hier ist eine überarbeitete Version, die den Projektnamen "PF-Cost: Patient Feature-based Cost Prediction" berücksichtigt und den Fokus auf die Kostenvorhersage legt:
-
 **PF-Cost: Patient Feature-based Cost Prediction – Ein Datenmanagement-Projekt mit synthetischen Patientendaten**
 
 PF-Cost ist ein Projekt im Bereich Datenmanagement, das sich mit der Entwicklung eines Modells zur patientenmerkmalsbasierten Kostenvorhersage im Gesundheitswesen beschäftigt.  Der vollständige Name lautet "Patient Feature-based Cost Prediction".  Um die dafür notwendigen Daten zu generieren, wurden synthetische Patientendaten mit der Open-Source-Software Synthea (Walonoski et al., 2017) erstellt. Das Projekt wurde im Rahmen des Moduls "Datenmanagement und Archivierung in der Forschung" des berufsbegleitenden Masterprogramms "Biomedizinische Informatik und Data Science" an der Hochschule Mannheim in Zusammenarbeit mit dem MIRACUM-Konsortium und der Graduate School Rhein-Neckar durchgeführt.
