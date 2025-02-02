@@ -1,0 +1,1 @@
+4.Das Modell wurde mittels R²-Wert validiert. Hier ergab sich ein Ergebnis von 0.997 mit einer dementsprechend sehr hohen Genauigkeit und einer durchschnittlichen Abweichung von 34.841 USD.
