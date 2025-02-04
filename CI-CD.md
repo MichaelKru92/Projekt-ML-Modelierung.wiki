@@ -1,0 +1,1 @@
+CICD & Deployment: Entwurf eines vereinfachten Continuous-Integration-Konzepts (z. B. GitHub Actions) für automatisierte Trainingsläufe und optionales Deployment in einer Testumgebung.
