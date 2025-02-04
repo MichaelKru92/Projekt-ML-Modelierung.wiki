@@ -15,7 +15,7 @@ Planung
 * Datenmanagementplan
 * [Fragestellung/Hypothese](https://github.com/MichaelKru92/Projekt-ML-Modelierung/wiki/Fragestellung-Hypothesen)
 * [Work Environment ](https://github.com/MichaelKru92/Projekt-ML-Modelierung/wiki/Work-Environment)
-* CI/CD
+* [CI/CD](https://github.com/MichaelKru92/Projekt-ML-Modelierung/wiki/CI-CD)
 ***
 
 Datenverarbeitung
