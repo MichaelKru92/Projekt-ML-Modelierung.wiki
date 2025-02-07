@@ -18,40 +18,44 @@ https://ec.europa.eu/research/participants/data/ref/h2020/grants_manual/hi/oa_pi
 https://forschungsdaten.info/themen/informieren-und-planen/datenmanagementplan/
 # Datenmanagementplan (DMP)
 
-## 0.  Projektformationen
-> Projekttitel:
+## 1.  Projektformationen
+**Projekttitel:**
 Thema 6. ML-Modellierung für die Prädiktion klinischer Ereignisse mit besonderem Fokus auf Versionskontrolle und Validierung
 
-> Institut:
-Graduate School Rhein-Neckar
+**Institut:**
+Graduate School Rhein-Neckar gGmbH, 
+Ernst-Boehe-Straße 4, 
+67059 Ludwigshafen, 
+Telefon: [+49 621 595 728-0](tel:+496215957280),
+Mail: [info@gsrn.de](mailto:info@gsrn.de); 
 Hochschule Mannheim
 
-> Kontaktinformationen:
-Till Bömmer (till.boemmer@master-bids.de),
-Michael Kruszewski (michael.kruszewski@master-bids.de),
-Eva Mieskes (eva.mieskes@master-bids.de), 
-Fabian Müller-Graf (fabian.mueller-graf@master-bids.de), 
-Florian Streuter (florian.streuter@master-bids.de), 
-Tician Schnitzler (tician.schnitzler@master-bids.de)
+**Kontaktinformationen:**
+Till Bömmer (till.boemmer@master-bids.de) - Work Environment (GitHub und Colab);
+Michael Kruszewski (michael.kruszewski@master-bids.de) - Deployment, CI/CD;
+Eva Mieskes (eva.mieskes@master-bids.de) - Agenda, DMP; 
+Fabian Müller-Graf (fabian.mueller-graf@master-bids.de) - Exploration der Daten; 
+Florian Streuter (florian.streuter@master-bids.de) - ETL Pipeline, Datenaufbereitung; 
+Tician Schnitzler (tician.schnitzler@master-bids.de) - ML-Modell und Validierung
 
-
-> Datum der ersten Version: ---
-> Datum der letzten Änderung: ---
-
-> Projektbeschreibung:
-Es handelt sich um eine Projektarbeit im Modul „Datenmanagement und Informationssysteme“ des Studiengangs Biomedizinische Informatik und Data Science. 
+**Projektbeschreibung:**
+Es handelt sich um eine Projektarbeit im Modul „Datenmanagement und Informationssysteme“ unter der Leitung von Gaetan Kamdje Wabo im Studiengang Biomedizinische Informatik und Data Science. 
 Weiter Informationen zur Aufgebanstellung erhalten Sie [hier](https://github.com/MichaelKru92/Projekt-ML-Modelierung/wiki/Projektbeschreibung).
 
-## 1. Datenbeschreibung
+**Datum der ersten Version: ---**
 
-## 2. 	Dokumentation und Qualitätssicherung
+**Datum der letzten Änderung: ---**
 
-## 3.	Speicherung, Backup und Datensicherung
+## 2. Datenbeschreibung
 
-## 4.	Rechtliche und ethische Aspekte
+## 3. 	Dokumentation und Qualitätssicherung
 
-## 5.	Datenarchevierung, Datenpublikation und Datenschutz
+## 4.	Speicherung, Backup und Datensicherung
 
-## 6.	Verantwortlichkeiten und Ressourcen
+## 5.	Rechtliche und ethische Aspekte
+
+## 6.	Datenarchevierung, Datenpublikation und Datenschutz
+
+## 7.	Verantwortlichkeiten und Ressourcen
 
 ## Allgemeine Funktion und Hintergrund
