@@ -28,7 +28,7 @@ Ernst-Boehe-Straße 4,
 67059 Ludwigshafen, 
 Telefon: [+49 621 595 728-0](tel:+496215957280),
 Mail: [info@gsrn.de](mailto:info@gsrn.de); 
-Hochschule Mannheim
+Hochschule Mannheim in Kooperation mit miracum
 
 **Kontaktinformationen:**
 Till Bömmer (till.boemmer@master-bids.de) - Work Environment (GitHub und Colab);
