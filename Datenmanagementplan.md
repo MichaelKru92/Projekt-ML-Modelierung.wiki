@@ -44,9 +44,10 @@ Weiter Informationen zur Aufgebanstellung erhalten Sie [hier](https://github.com
 
 **Datum der ersten Version: ---**
 
-**Datum der letzten Änderung: ---**
+**Datum der letzten Änderung: 07.02.2025**
 
 ## 2. Datenbeschreibung
+Es wurden synthetische Patientendaten Daten der Synthea-Datenbank verwendet.
 
 ## 3. 	Dokumentation und Qualitätssicherung
 
