@@ -28,7 +28,7 @@ CI/CD steht für "Continuous Integration" (kontinuierliche Integration) und "Con
 * **Effizienz**: Automatisierung reduziert manuelle Aufgaben und spart Zeit und Ressourcen.
 * **Bessere Zusammenarbeit**: CI/CD fördert die Zusammenarbeit zwischen Entwicklungs- und Betriebsteams.
 
-### CI/CD in unserem Projekt
+### CI/CD in PF-Cost
 
 Unser Projekt nutzt CI/CD-Pipelines, um die Qualität unseres Codes zu gewährleisten und neue Versionen schnell bereitzustellen.
 
