@@ -41,7 +41,7 @@ Unser Projekt nutzt CI/CD-Pipelines, um die Qualität unseres Codes zu gewährle
 * **App:** Für die Interaktion mit unserem ML-Modell wurde eine Web-Applikation auf Basis des Python-Frameworks Flask realisiert. Diese Applikation ermöglicht die strukturierte Erfassung von Patientendaten über eine interaktive Weboberfläche. Die Flask-Applikation fungiert als Bindeglied zwischen der Weboberfläche und dem Modell und gewährleistet die korrekte Verarbeitung und Auswertung der Daten."
 * **Automatisiertes Deployment**: Wir nutzen Render, einen Cloud-Service für Hosting und Deployment, um unsere Anwendung automatisch bereitzustellen.
 * **Pages.yml**: Die Datei "Pages.yml" enthält die Konfiguration für das Deployment auf Render.
-* **Link zum Model:** [https://projekt-ml-modelierung.onrender.com/predict](https://projekt-ml-modelierung.onrender.com/predict)
+* **Link zum Model:** [https://projekt-ml-modelierung.onrender.com/](https://projekt-ml-modelierung.onrender.com/)
 
 ### Anwendungsbereiche unseres Modells
 
