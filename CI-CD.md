@@ -34,7 +34,7 @@ Unser Projekt nutzt CI/CD-Pipelines, um die Qualität unseres Codes zu gewährle
 
 **Continuous Integration (CI)**:
 
-* **Python Code Checks**: Bei jedem Pull Request oder Push in unser Repository wird die Datei "Python CI.yml" ausgeführt. Diese Datei enthält Anweisungen, um unseren Python-Code zu überprüfen und mögliche Fehler oder Syntaxprobleme zu finden.
+* **Python Code Checks**: Bei jedem Pull Request oder Push in unser Repository wird die Datei "Python CI.yml" ausgeführt. Diese Datei enthält Anweisungen, um unseren Python-Code unseres Models ("Modelentwicklung und Modelvalidierung auf Fakedatenbank") zu überprüfen und mögliche Fehler oder Syntaxprobleme zu finden.
 * **Modelltests**: Bei jedem Push oder Pull Request zum Hauptzweig wird die Datei "Model Test.yml" ausgeführt. Diese Datei testet unser trainiertes Modell ("optimized_xbg_model.pkl") mit synthetischen Patientendaten, um sicherzustellen, dass Änderungen im Code nicht die Genauigkeit des Modells beeinträchtigen.
 
 **Continuous Deployment (CD)**:
