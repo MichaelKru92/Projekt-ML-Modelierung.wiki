@@ -13,7 +13,7 @@ Dieses Wiki dient als umfassende Dokumentation des Projekts PF-Cost. Es enthält
 **Inhalte des Wikis**
 
 * **Planung und Organisation**
-* **Datenverarbeitung:**
+* **Datenverarbeitung**
 * **Dokumentation der Ergebnisse**
 
 **Nutzen**
