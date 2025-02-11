@@ -1,12 +1,12 @@
 *  [Home](https://github.com/MichaelKru92/Projekt-ML-Modelierung/wiki)
 ***
-Themenaufteilung
-* Agenda, Datenmanagementplan - Eva
-* Work Environment (Github und colab) - Till
-* ETL Pipline, datenaufbereitung - Florian
-* Exploration der Daten - Fabian
-* ML-Modell und Validierung - Tician
-* Deployment, CICd - Michael
+Ansprechpartner
+* Eva Mieskes - Agenda, Datenmanagementplan
+* Till Bömmer - Work Environment
+* Florian Streuter - ETL Pipline, Datenaufbereitung
+* Fabian Müller-Graf - Datenexploration
+* Tician Schnitzler - ML-Modell, Validierung
+* Michael Kruszewski - CI/CD, Deployment
 
 ***
 
