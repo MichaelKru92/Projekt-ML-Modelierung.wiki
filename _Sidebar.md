@@ -10,7 +10,7 @@ Ansprechpartner
 
 ***
 
-Planung
+Planung & Organisation
 * [Aufgabenstellung](https://github.com/MichaelKru92/Projekt-ML-Modelierung/wiki/Aufgabenstellung)
 * [Datenmanagementplan](https://github.com/MichaelKru92/Projekt-ML-Modelierung/wiki/Datenmanagementplan)
 * [Fragestellung/Hypothese](https://github.com/MichaelKru92/Projekt-ML-Modelierung/wiki/Fragestellung-Hypothesen)
