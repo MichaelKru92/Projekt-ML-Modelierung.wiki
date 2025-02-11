@@ -11,7 +11,7 @@ Themenaufteilung
 ***
 
 Planung
-* [Thema](https://github.com/MichaelKru92/Projekt-ML-Modelierung/wiki/Projektbeschreibung)
+* [Aufgabenstellung](https://github.com/MichaelKru92/Projekt-ML-Modelierung/wiki/Aufgabenstellung)
 * Datenmanagementplan
 * [Fragestellung/Hypothese](https://github.com/MichaelKru92/Projekt-ML-Modelierung/wiki/Fragestellung-Hypothesen)
 * [Work Environment ](https://github.com/MichaelKru92/Projekt-ML-Modelierung/wiki/Work-Environment)
