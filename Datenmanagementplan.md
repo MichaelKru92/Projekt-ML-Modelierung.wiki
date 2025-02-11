@@ -42,9 +42,9 @@ Tician Schnitzler (tician.schnitzler@master-bids.de) - ML-Modell und Validierung
 Es handelt sich um eine Projektarbeit im Modul „Datenmanagement und Informationssysteme“ unter der Leitung von Gaetan Kamdje Wabo im Studiengang Biomedizinische Informatik und Data Science. 
 Weiter Informationen zur Aufgebanstellung erhalten Sie [hier](https://github.com/MichaelKru92/Projekt-ML-Modelierung/wiki/Projektbeschreibung).
 
-**Datum der ersten Version: ---**
+**Datum der ersten Version: 13.02.2025**
 
-**Datum der letzten Änderung: 07.02.2025**
+**Datum der letzten Änderung: 11.02.2025**
 
 ## 2. Datenbeschreibung
 Es wurden synthetische Patientendaten Daten der Synthea-Datenbank verwendet.
