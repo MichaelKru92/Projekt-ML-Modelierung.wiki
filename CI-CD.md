@@ -20,6 +20,8 @@ CI/CD steht für "Continuous Integration" (kontinuierliche Integration) und "Con
 * CD geht noch einen Schritt weiter als Continuous Delivery und automatisiert den gesamten Bereitstellungsprozess bis hin zur Produktionsumgebung.
 * Jede Codeänderung, die die Tests erfolgreich durchläuft, wird automatisch in der Produktion bereitgestellt.
 
+![Github Actions](https://github.com/user-attachments/assets/b5e91649-c0aa-406e-9e07-40645fc536b1)
+
 ### Warum ist CI/CD wichtig?
 
 * **Schnellere Releases**: Durch Automatisierung können neue Funktionen und Updates schneller veröffentlicht werden.
