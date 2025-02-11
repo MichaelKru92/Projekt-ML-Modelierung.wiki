@@ -59,4 +59,4 @@ Es wurden synthetische Patientendaten Daten der Synthea-Datenbank verwendet.
 
 ## 7.	Verantwortlichkeiten und Ressourcen
 
-## Allgemeine Funktion und Hintergrund
+# Allgemeine Funktion und Hintergrund
