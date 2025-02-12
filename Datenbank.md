@@ -12,9 +12,7 @@ Dazu wird besonderer Wert auf folgende Punkte gelegt:
 3. Modellierung 
 4. Modellvalidierung 
 
-
-
-1.Die Pipeline zur Datenexploration, Datenvorverarbeitung, Erstellung einer SQL Datenbank, Befüllung der Datenbank findet sich in dem file "[Synthea_Data_Exploration_Code.ipynb](https://github.com/MichaelKru92/Projekt-ML-Modelierung/blob/main/Synthea_Data_Exploration_Code.ipynb)". 
+1.Die Pipeline zur Datenexploration, Datenvorverarbeitung, Erstellung einer SQL Datenbank, Befüllung der Datenbank findet sich in den Schritt für Schritt-files unter "Code". 
 Im ersten Schritt wurde eine Datenbank mit dem Namen synthea.db angelegt. 
 Im Anschluss wurden die Daten aus dem Allergy Datenset für einen Überblick explorativ analaysiert. Hier wurden die Häufigsten Top 10 Attribute folgender Parameter visualisiert: Allergien, Careplans, Diagnosis, Hauptdiagnose, Devices, Bildgebung, Impfungen, Medikamente, Untersuchungen, Gesundheitseinrichtung Name, Gesundheitseinrichtung ZIP, Geschlechtsverteilung, Prozeduren, Spezialisierungen. 
 
