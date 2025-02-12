@@ -5,7 +5,7 @@ Den Link zum aktuellen DMP finden Sie [hier](https://github.com/MichaelKru92/Pro
 # Allgemeine Funktion und Hintergrund
 Im DMP ist festgehalten, wie mit Daten im Rahmen des Projekt umgegangen wird. 
 Die Inhalte sind:
-1. Administrative Daten zum Projekt
+1. Administrative Daten
 
 2. Verantwortlichkeiten
 
