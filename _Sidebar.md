@@ -20,7 +20,7 @@ Planung & Organisation
 
 Datenverarbeitung
 * [Erstellung der Quelldatenbank](https://github.com/MichaelKru92/Projekt-ML-Modelierung/wiki/Datenbank)
-* Quelldatenmodel
+* [Quelldatenmodel - NULL](XXX)
 * [Datenqualität - NULL](XXX)
 * [ETL Porzess - NULL](XXX)
 * [Programmierung des ML-Models](https://github.com/MichaelKru92/Projekt-ML-Modelierung/wiki/Programmierung-des-ML%E2%80%90Models)
