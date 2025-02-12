@@ -1,5 +1,5 @@
 # Primäre Hypothese: 
-Es kann ML-Modell entwickelt werden was auf Grundlage von Patienten Features (z. B. BMI, Alter, Krankenversicherung und Anzahl der Medikamente) die zukünftigen Gesundheitskosten abschätzen kann.
+Es kann ML-Modell entwickelt und validiert werden was auf Grundlage von Patienten Features (z. B. BMI, Alter, Krankenversicherung und Anzahl der Medikamente) die zukünftigen Gesundheitskosten abschätzen kann.
 
 # Weitere Zielsetzungen:
 * Datenvorverarbeitung: Aufbau einer strukturierten Pipeline (z. B. in Python), die Rohdaten reinigt, anreichert und Features extrahiert.
