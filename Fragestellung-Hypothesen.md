@@ -1,8 +1,8 @@
-- ⁠Provider stellt Diagnose: Cluster zu Fachrichtung/Beruf (EVA)\
-- Diagnose führt zu Kosten der Behandlung (Payer). (Till)\
-- Diagnose vorhersage von Restlebenszeit in Tagen? (Florian)\
-- ZIP Code Vorhersagen anhand der Diagnose. (Michael)\
-- Korrelation zwischen Restlebenszeit bei Diagnose XX pro ZIP/Code/Country. (Michael)\
-- Korreliert die Warhscheinlichkeit für Impfung mit Geschlecht, Alter, Vorerkrankungen, Ethnie, ZIP Code? (Tician)\
-- Mortalität bei Diagnose X zwischen Unterschiedlichen Health Providers (Florian)\
-- Vorhersage der zu erwartenden Behandlungszeit bei Diagnose X zwischen den Healt Providern (Fabian)\
+# Primäre Hypothese: 
+Es kann ML-Modell entwickelt werden was auf Grundlage von Patienten Features (z. B. BMI, Alter, Krankenversicherung und Anzahl der Medikamente) die zukünftigen Gesundheitskosten abschätzen kann.
+
+# Weitere Zielsetzungen:
+* Datenvorverarbeitung: Aufbau einer strukturierten Pipeline (z. B. in Python), die Rohdaten reinigt, anreichert und Features extrahiert.
+* Versionierung (Data & Model): Einführung von Tools wie DVC (Data Version Control) oder Git LFS, um Daten- und Modellversionen in verschiedenen Stadien zu tracken.
+* Modellvalidierung: Umsetzung eines strengen Validierungs- und Testprozesses (z. B. Cross-Validation, ROC-Kurven, Metrikenreport).
+* CICD & Deployment: Entwurf eines vereinfachten Continuous-Integration-Konzepts (z. B. GitHub Actions) für automatisierte Trainingsläufe und optionales Deployment in einer Testumgebung
