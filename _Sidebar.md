@@ -1,4 +1,3 @@
-***
 Ansprechpartner
 * Eva Mieskes - Agenda, Datenmanagementplan
 * Till Bömmer - Work Environment
