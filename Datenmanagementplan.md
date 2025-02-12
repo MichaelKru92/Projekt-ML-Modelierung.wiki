@@ -1,6 +1,9 @@
 # Datenmanagementplan (DMP)
 
 ## 1.  Projektformationen
+**Projektname:**
+PF-Cost Prediction: Patient Feature-based Cost Prediction
+
 **Projekttitel:**
 Thema 6. ML-Modellierung für die Prädiktion klinischer Ereignisse mit besonderem Fokus auf Versionskontrolle und Validierung
 
