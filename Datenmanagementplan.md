@@ -8,7 +8,7 @@ Die Inhalte sind:
 1. Administrative Daten zum Projekt
 2. Verantwortlichkeiten
 3. Datenmanagement
-> 3.1. Datenerhebung (Daten generieren und bearbeiten)`
-> 3.2. Datenspeicherung und Datenzugriff`
-> 3.3. Datendokumentation und Metadaten erstellen`
-> 3.4. Data Sharing`
+3.1. Datenerhebung (Daten generieren und bearbeiten)
+3.2. Datenspeicherung und Datenzugriff
+3.3. Datendokumentation und Metadaten erstellen
+3.4. Data Sharing
