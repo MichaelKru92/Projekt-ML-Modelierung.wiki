@@ -6,8 +6,9 @@ Den Link zum aktuellen DMP finden Sie [hier](https://github.com/MichaelKru92/Pro
 Im DMP ist festgehalten, wie mit Daten im Rahmen des Projekt umgegangen wird. 
 Die Inhalte sind:
 1. Administrative Daten zum Projekt
-2.  Verantwortlichkeiten
+2. Verantwortlichkeiten
 3. Datenmanagement
+
 3.1. Datenerhebung (Daten generieren und bearbeiten)`
 3.2. Datenspeicherung und Datenzugriff`
 3.3. Datendokumentation und Metadaten erstellen`
