@@ -1,48 +1,4 @@
-[Datenmanagementplan (DMP)](https://github.com/MichaelKru92/Projekt-ML-Modelierung/blob/1d775f6e3c59e29b6cefd8ce97e49712b5f3f8eb/DMP_PF-Cost.docx)# 
-
-## 1.  Projektformationen
-**Projektname:**
-PF-Cost Prediction - Patient Feature-based Cost Prediction
-
-**Projekttitel:**
-Thema 6. ML-Modellierung für die Prädiktion klinischer Ereignisse mit besonderem Fokus auf Versionskontrolle und Validierung
-
-**Institut:**
-Graduate School Rhein-Neckar gGmbH, 
-Ernst-Boehe-Straße 4, 
-67059 Ludwigshafen, 
-Telefon: [+49 621 595 728-0](tel:+496215957280),
-Mail: [info@gsrn.de](mailto:info@gsrn.de); 
-Hochschule Mannheim in Kooperation mit miracum
-
-**Kontaktinformationen:**
-Till Bömmer (till.boemmer@master-bids.de) - Work Environment (GitHub und Colab);
-Michael Kruszewski (michael.kruszewski@master-bids.de) - Deployment, CI/CD;
-Eva Mieskes (eva.mieskes@master-bids.de) - Agenda, DMP; 
-Fabian Müller-Graf (fabian.mueller-graf@master-bids.de) - Exploration der Daten; 
-Florian Streuter (florian.streuter@master-bids.de) - ETL Pipeline, Datenaufbereitung; 
-Tician Schnitzler (tician.schnitzler@master-bids.de) - ML-Modell und Validierung
-
-**Projektbeschreibung:**
-Es handelt sich um eine Projektarbeit im Modul „Datenmanagement und Informationssysteme“ unter der Leitung von Gaetan Kamdje Wabo im Studiengang Biomedizinische Informatik und Data Science. 
-Weiter Informationen zur Aufgebanstellung erhalten Sie [hier](https://github.com/MichaelKru92/Projekt-ML-Modelierung/wiki/Projektbeschreibung).
-
-**Datum der ersten Version: 13.02.2025**
-
-**Datum der letzten Änderung: 11.02.2025**
-
-## 2. Datenbeschreibung
-Es wurden synthetische Patientendaten Daten der Synthea-Datenbank verwendet.
-
-## 3. 	Dokumentation und Qualitätssicherung
-
-## 4.	Speicherung, Backup und Datensicherung
-
-## 5.	Rechtliche und ethische Aspekte
-
-## 6.	Datenarchevierung, Datenpublikation und Datenschutz
-
-## 7.	Verantwortlichkeiten und Ressourcen
+# [Datenmanagementplan (DMP)](https://github.com/MichaelKru92/Projekt-ML-Modelierung/blob/1d775f6e3c59e29b6cefd8ce97e49712b5f3f8eb/DMP_PF-Cost.docx) 
 
 # Allgemeine Funktion und Hintergrund
 Data Management Plans (DMPs) are a key element of good data management. A
